@@ -4,43 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taha Hajji · Data Science & Data Engineering</title>
-<meta name="description" content="Taha Hajji, final-year data science student at ESI Rabat. Projects in multilingual NLP, computer vision and data engineering. Seeking a 2027 PFE internship.">
-<link rel="stylesheet" href="style.css?v=work">
+<meta name="description" content="Taha Hajji, final-year data science student at ESI Rabat. Projects in multilingual NLP, computer vision and data engineering. Available for a 2027 PFE internship.">
+<link rel="stylesheet" href="style.css?v=forest">
 </head>
 <body id="home">
 <header><nav class="wrap" aria-label="Main">
-<a class="brand" href="#home"><svg viewBox="0 0 36 32" width="36" aria-hidden="true"><path d="M1 5H22M11 5V28M20 12V28M20 19H32M32 5V28" stroke="currentColor" stroke-width="4" fill="none"/></svg>Taha Hajji</a>
+<a class="brand" href="#home"><b aria-hidden="true">TH</b>Taha Hajji</a>
 <div class="navlinks"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">Education</a><a href="#skills">Skills</a></div>
-<a class="contact" href="#contact">Contact <span>↗</span></a>
+<a class="contact" href="#contact">Get in touch ↗</a>
 </nav></header>
 <main>
 <section class="hero">
 <div class="wrap intro">
 <div class="bio">
 <p class="status">Seeking a 2027 PFE internship</p>
-<h1>Taha Hajji<span>.</span></h1>
+<h1>Taha Hajji</h1>
 <h2>Data Science &amp; Data Engineering</h2>
-<p>I'm a final-year engineering student at ESI in Rabat, Morocco. I’ve worked on matching names across records, analyzing multilingual YouTube comments and detecting vehicle damage in photos.</p>
-<div class="actions"><a class="primary" href="#projects">Explore projects <span>↓</span></a><a href="https://github.com/tahtooooh">GitHub ↗</a><a href="https://www.linkedin.com/in/taha-hajji-26000a352">LinkedIn ↗</a></div>
+<p>I’m a final-year engineering student at ESI in Rabat, Morocco. I build data pipelines and apply machine learning to text and images, from matching names across records to identifying vehicle damage.</p>
+<div class="actions"><a class="primary" href="#projects">View projects <span>↓</span></a><a href="https://github.com/tahtooooh">GitHub ↗</a><a href="https://www.linkedin.com/in/taha-hajji-26000a352">LinkedIn ↗</a></div>
 </div>
 <div class="portrait"><img src="taha-hajji.webp" alt="Taha Hajji" width="475" height="525" fetchpriority="high"></div>
 </div></section>
-<section class="wrap block" id="projects">
+<section id="projects"><div class="wrap block">
 <h2>Selected projects</h2>
 <div class="work">
-<article class="row"><div><small>Data engineering &amp; NLP</small>
+<article class="row"><div><small>Multilingual sentiment analysis</small>
 <h3>YouTube Intelligence Platform</h3><a href="https://github.com/app5-dev/youtube-intelligence-platform" aria-label="YouTube Intelligence Platform on GitHub">View on GitHub ↗</a></div><div><p>I integrated XLM-RoBERTa into a PySpark pipeline to classify comments in multiple languages. For each video, I calculated the share of positive, neutral and negative comments.</p>
 <p>The batch job skips unchanged comments and stores scores in Iceberg. It runs independently of the team’s Kafka pipeline for video metadata.</p>
-<p class="tech">Python · YouTube Data API v3 · Kafka · PostgreSQL · HDFS · PySpark · Spark SQL · Spark ML · Iceberg · PyTorch · Hugging Face Transformers · Docker Compose</p></div></article>
-<article class="row"><div><small>Computer vision · AXA HackShield 2026</small>
+<p class="tech"><strong>Stack</strong> Python · YouTube Data API v3 · Kafka · PostgreSQL · HDFS · PySpark · Spark SQL · Spark ML · Iceberg · PyTorch · Hugging Face Transformers · Docker Compose</p></div></article>
+<article class="row"><div><small>AXA HackShield 2026</small>
 <h3>VeriClaim</h3><a href="https://github.com/tahtooooh/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge/tree/BRANCH_APOLLO" aria-label="VeriClaim APOLLO branch on GitHub">View on GitHub ↗</a></div><div><p>Our APOLLO team built a prototype that compares vehicle photos, repair estimates and accident reports. When the evidence conflicts, an agent can review the claim alongside the relevant policy clauses.</p>
-<p>On 256 test images, our updated model improved the overlap between predicted and annotated damage regions from 24.21% to 32.21% mean IoU.</p>
-<p class="tech">Python · PyTorch · Flask · React · PostgreSQL · Docker Compose</p></div></article>
-<article class="row"><div><small>Data warehousing · Business intelligence</small>
+<p>On 256 test images, our model improved from 24.21% to 32.21% mean IoU, a measure of how closely predicted damage regions match the annotations.</p>
+<p class="tech"><strong>Stack</strong> Python · PyTorch · Flask · React · PostgreSQL · Docker Compose</p></div></article>
+<article class="row"><div><small>Data engineering</small>
 <h3>Sales Data Warehouse</h3><a href="https://github.com/tahtooooh/Data-Warehouse-Project-" aria-label="Sales Data Warehouse on GitHub">View on GitHub ↗</a></div><div><p>I combined six ERP and CRM files in SQL Server so sales could be analyzed by customer and product. The pipeline keeps raw records, cleans inconsistencies and builds a star schema for reporting.</p>
 <p>Stored procedures handle loading and transformation. SQL checks validate the cleaned tables and the final reporting model.</p>
-<p class="tech">SQL Server · T-SQL · ETL · Bronze, Silver &amp; Gold layers · Dimensional modeling</p></div></article>
-</div></section>
+<p class="tech"><strong>Stack</strong> SQL Server · T-SQL · ETL · Bronze, Silver &amp; Gold layers · Dimensional modeling</p></div></article>
+</div></div></section>
 <section class="wrap block" id="experience"><h2>Experience</h2>
 <article class="row"><div><small>Jul – Aug 2026</small><h3>Caisse Marocaine des Retraites</h3>Data Science Intern</div>
 <div><h4>Identity matching</h4><p>I normalized names and used RapidFuzz to classify matches across two record formats. A CRF model separated given names from family names, with confidence scores exported to Excel for manual review.</p>
@@ -48,7 +48,7 @@
 <article class="row"><div><small>Jul – Aug 2025</small><h3>Ministère de l’Éducation</h3>Data Analyst Intern</div><div><h4>Education reporting</h4><p>I automated data cleaning and consolidation in Excel and Power Query, explored trends with Python and built Power BI dashboards to track education indicators.</p></div></article>
 </section>
 <section class="wrap block" id="about"><h2>Education</h2>
-<div class="row"><small>2024 – 2027 · Expected</small><div><h3>Engineering degree in Data Science</h3>École des Sciences de l’Information, Rabat</div></div>
+<div class="row"><small>2024 – 2027 (expected)</small><div><h3>Engineering degree in Data Science</h3>École des Sciences de l’Information, Rabat</div></div>
 <div class="row"><small>2021 – 2024</small><div><h3>Preparatory classes in Mathematics &amp; Physics</h3>CPGE, Errachidia</div></div>
 <div class="row"><small>2020 – 2021</small><div><h3>Baccalaureate in Mathematical Sciences</h3>Lycée Hassan II, Midelt</div></div>
 </section>
